@@ -1,0 +1,8 @@
+psycopg[binary]
+pgvector
+sentence-transformers
+torch
+requests
+pymupdf
+python-dotenv
+pytest
